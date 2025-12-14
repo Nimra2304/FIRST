@@ -1,0 +1,12 @@
+deepface
+tensorflow
+opencv-python
+pandas
+numpy
+mtcnn
+retina-face
+tqdm
+Pillow
+flask
+flask-cors
+gdown
